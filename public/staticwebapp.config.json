@@ -1,0 +1,22 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.csr.html",
+    "exclude": ["/media/*", "/*.{js,css,svg,png,jpg,webp,ico,woff2,txt,xml,json}"]
+  },
+  "routes": [
+    {
+      "route": "/*.{js,css}",
+      "headers": { "cache-control": "public, max-age=31536000, immutable" }
+    },
+    {
+      "route": "/media/*",
+      "headers": { "cache-control": "public, max-age=31536000, immutable" }
+    }
+  ],
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+  }
+}
