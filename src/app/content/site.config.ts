@@ -1,10 +1,10 @@
 export const SITE = {
   name: 'Trialfa',
   legalName: 'Trialfa di Fabrizio Pititto',
-  vatNumber: '[numero]',
-  address: '[Sede]',
-  email: '[email]',
+  vatNumber: '16119691000',
+  address: 'Roma',
+  email: 'info@trialfa.eu',
   bookingUrl: '/#contatti',
   contactEndpoint: '/api/contact',
-  accessibilityReviewDate: '[data ultimo controllo]',
+  accessibilityReviewDate: '7 dicembre 2026',
 } as const;

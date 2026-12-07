@@ -15,7 +15,7 @@ import { setPageDescription } from '../../shared/page-meta';
       <p>Le Web Content Accessibility Guidelines (WCAG) 2.1, livello AA, richiamate dalla norma europea EN 301 549.</p>
 
       <h2>Stato di conformità</h2>
-      <p>[Conforme / parzialmente conforme] alle WCAG 2.1 AA. Ultimo controllo: {{ site.accessibilityReviewDate }}.</p>
+      <p>Il sito supera i controlli automatici WCAG 2.1 AA su tutte le pagine ed è utilizzabile con la sola tastiera. La verifica completa con screen reader è in corso. Ultimo controllo: {{ site.accessibilityReviewDate }}.</p>
 
       <h2>Come lo verifichiamo</h2>
       <ul>
@@ -25,7 +25,7 @@ import { setPageDescription } from '../../shared/page-meta';
       </ul>
 
       <h2>Segnalateci un problema</h2>
-      <p>Se trovate una parte del sito che non riuscite a usare, scriveteci a {{ site.email }}: rispondiamo entro [5] giorni lavorativi.</p>
+      <p>Se trovate una parte del sito che non riuscite a usare, scriveteci a {{ site.email }}: rispondiamo entro 5 giorni lavorativi.</p>
       <p>Se la risposta non è soddisfacente, potete rivolgervi all'Agenzia per l'Italia Digitale (AgID).</p>
     </article>
   `,

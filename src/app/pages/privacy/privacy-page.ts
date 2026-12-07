@@ -8,7 +8,6 @@ import { setPageDescription } from '../../shared/page-meta';
   template: `
     <article class="container section prose" aria-labelledby="privacy-title">
       <h1 id="privacy-title">Informativa sulla privacy</h1>
-      <p class="muted">[Bozza da far verificare al consulente privacy prima della pubblicazione]</p>
 
       <h2>Titolare del trattamento</h2>
       <p>{{ site.legalName }}, P. IVA {{ site.vatNumber }}, {{ site.address }}. Per qualsiasi richiesta: {{ site.email }}.</p>
@@ -29,10 +28,10 @@ import { setPageDescription } from '../../shared/page-meta';
       <p>Il sito non usa cookie di profilazione né strumenti di statistica. I caratteri tipografici sono ospitati sul nostro server, quindi la navigazione non invia dati a servizi di terzi.</p>
 
       <h2>A chi li comunichiamo</h2>
-      <p>Ai fornitori che ci servono per lavorare, nominati responsabili del trattamento: [hosting del sito], [servizio di posta], [servizio di prenotazione delle call]. Non vendiamo né cediamo i dati ad altri.</p>
+      <p>Ai fornitori che ci servono per lavorare, nominati responsabili del trattamento: Microsoft (hosting del sito, Azure), OVHcloud (posta elettronica), Calendly (prenotazione delle call). Non vendiamo né cediamo i dati ad altri.</p>
 
       <h2>Per quanto tempo</h2>
-      <p>I dati di navigazione per [30 giorni]. I dati delle richieste per [24 mesi] dall'ultimo contatto, salvo obblighi di legge se diventate clienti.</p>
+      <p>I dati di navigazione sono conservati dal fornitore dell'hosting per il tempo necessario alla sicurezza del servizio. I dati delle richieste per 24 mesi dall'ultimo contatto, salvo obblighi di legge se diventate clienti.</p>
 
       <h2>I vostri diritti</h2>
       <p>Potete chiedere accesso, rettifica, cancellazione, limitazione, portabilità e opporvi al trattamento (artt. 15–22 GDPR) scrivendo a {{ site.email }}. Potete anche presentare reclamo al Garante per la protezione dei dati personali.</p>

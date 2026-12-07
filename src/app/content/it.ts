@@ -153,7 +153,7 @@ export const IT: SiteContent = {
     steps: [
       { title: 'Call di 30 minuti', text: 'Ci raccontate il sito o il processo. È gratuita e senza impegno.' },
       { title: 'Proposta scritta', text: 'Entro 24 ore ricevete cosa facciamo, in quanto tempo e a che prezzo.' },
-      { title: 'Lavoro', text: 'Vi aggiorniamo [ogni settimana] su cosa è fatto e cosa manca.' },
+      { title: 'Lavoro', text: 'Vi aggiorniamo ogni settimana su cosa è fatto e cosa manca.' },
       { title: 'Consegna', text: 'Verifichiamo insieme il risultato. Codice e account restano intestati a voi.' },
     ],
   },
@@ -351,7 +351,7 @@ export const IT: SiteContent = {
         },
         {
           question: 'Quanto dura un audit?',
-          answer: '[Da confermare: dipende dal numero di pagine e di flussi.]',
+          answer: 'Di solito da 3 a 10 giorni lavorativi, a seconda di quante pagine e quanti percorsi d’acquisto ci sono. I tempi precisi sono scritti nella proposta.',
         },
       ],
     },
