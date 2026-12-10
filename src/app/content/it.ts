@@ -160,9 +160,8 @@ export const IT: SiteContent = {
       {
         kind: 'converter',
         title: 'Convertitore di valute che funziona anche senza rete',
-        text: 'Un’app per il telefono, pensata per chi viaggia o lavora con l’estero. Si installa direttamente dal browser e converte tra 33 valute con i tassi aggiornati.',
+        text: 'Un’app per il telefono, pensata per chi viaggia o lavora con l’estero: converte tra 33 valute con i tassi aggiornati.',
         highlights: [
-          'Si installa sul telefono dal browser, senza passare dagli store',
           'Tassi aggiornati in automatico, con l’ora dell’ultimo aggiornamento sempre in vista',
           'Senza rete usa gli ultimi tassi scaricati e lo dice chiaramente',
           'Ricorda le valute preferite e l’ultima coppia usata',
