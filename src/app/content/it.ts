@@ -122,7 +122,7 @@ export const IT: SiteContent = {
   },
   projects: {
     title: 'Alcuni progetti',
-    intro: 'Due esempi di cosa costruiamo: software che legge i dati al posto vostro e l’AI che toglie lavoro ripetitivo a una piccola attività.',
+    intro: 'Alcuni esempi di cosa costruiamo: software che legge i dati al posto vostro, l’AI che toglie lavoro ripetitivo a una piccola attività e app che si usano dal telefono.',
     items: [
       {
         kind: 'portfolio',
@@ -144,6 +144,28 @@ export const IT: SiteContent = {
           'Se manca qualcosa, come l’orario o l’indirizzo, lo chiede al cliente',
           'Calcola il totale e manda la conferma: nessun ordine sfugge',
           'Lo staff vede le comande in ordine di ritiro e conferma con un tocco',
+        ],
+      },
+      {
+        kind: 'expenses',
+        title: 'Splitta: le spese condivise, divise senza fogli Excel',
+        text: 'Due persone pagano le spese di casa con carte diverse. A fine mese caricano gli estratti conto scaricati dalla banca e l’app dice chi deve quanto all’altro, senza ricopiare un movimento.',
+        highlights: [
+          'Importazione degli estratti conto di carte e banche diverse, ognuna con il suo formato',
+          'Ogni spesa si segna come condivisa o personale, con la sua categoria',
+          'Riepilogo del mese: totali per categoria e saldo finale tra le due persone',
+          'Dati condivisi e protetti da accesso, consultabili da entrambi su telefono e computer',
+        ],
+      },
+      {
+        kind: 'converter',
+        title: 'Convertitore di valute che funziona anche senza rete',
+        text: 'Un’app per il telefono, pensata per chi viaggia o lavora con l’estero. Si installa direttamente dal browser e converte tra 33 valute con i tassi aggiornati.',
+        highlights: [
+          'Si installa sul telefono dal browser, senza passare dagli store',
+          'Tassi aggiornati in automatico, con l’ora dell’ultimo aggiornamento sempre in vista',
+          'Senza rete usa gli ultimi tassi scaricati e lo dice chiaramente',
+          'Ricorda le valute preferite e l’ultima coppia usata',
         ],
       },
     ],

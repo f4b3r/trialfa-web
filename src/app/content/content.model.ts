@@ -43,7 +43,7 @@ export interface ShowcaseTab {
 }
 
 export interface Project {
-  readonly kind: 'portfolio' | 'orders';
+  readonly kind: 'portfolio' | 'orders' | 'expenses' | 'converter';
   readonly title: string;
   readonly text: string;
   readonly highlights: readonly string[];

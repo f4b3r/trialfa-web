@@ -1,12 +1,14 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { IT } from '../../../content/it';
 import { WorksList } from '../../../shared/works-list';
+import { ConverterMock } from './converter-mock';
+import { ExpensesMock } from './expenses-mock';
 import { OrdersMock } from './orders-mock';
 import { PortfolioMock } from './portfolio-mock';
 
 @Component({
   selector: 'app-projects-section',
-  imports: [PortfolioMock, OrdersMock, WorksList],
+  imports: [PortfolioMock, OrdersMock, ExpensesMock, ConverterMock, WorksList],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <section id="progetti" class="section" aria-labelledby="projects-title">
@@ -31,6 +33,12 @@ import { PortfolioMock } from './portfolio-mock';
                 }
                 @case ('orders') {
                   <app-orders-mock />
+                }
+                @case ('expenses') {
+                  <app-expenses-mock />
+                }
+                @case ('converter') {
+                  <app-converter-mock />
                 }
               }
             </div>
