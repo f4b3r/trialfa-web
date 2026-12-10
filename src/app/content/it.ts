@@ -9,7 +9,7 @@ export const IT: SiteContent = {
   ],
   navCta: 'Prenota una call',
   hero: {
-    title: 'Costruiamo il software che non trovate già pronto',
+    title: 'Creiamo software su misura, qualunque sia la vostra esigenza',
     lead: 'Automazioni, gestionali, assistenti AI e siti web per piccole e medie aziende. Parlate direttamente con chi fa il lavoro, dalla prima call alla consegna.',
     primaryCta: 'Prenota una call di 30 minuti',
     secondaryCta: 'Vedi i prezzi',
