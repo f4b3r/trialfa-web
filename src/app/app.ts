@@ -4,6 +4,7 @@ import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { filter, map } from 'rxjs';
 import { SiteFooter } from './layout/site-footer';
 import { SiteHeader } from './layout/site-header';
+import { Seo } from './shared/seo';
 
 @Component({
   selector: 'app-root',
@@ -48,4 +49,8 @@ export class App {
     { initialValue: this.router.url },
   );
   protected readonly skipHref = computed(() => `${this.url().split('#')[0]}#contenuto`);
+
+  constructor() {
+    inject(Seo).start();
+  }
 }

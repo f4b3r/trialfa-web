@@ -1,5 +1,6 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, DestroyRef, effect, inject, input } from '@angular/core';
 import { FaqBlock } from '../../../content/content.model';
+import { Seo } from '../../../shared/seo';
 
 @Component({
   selector: 'app-faq-section',
@@ -49,4 +50,20 @@ import { FaqBlock } from '../../../content/content.model';
 export class FaqSection {
   readonly faq = input.required<FaqBlock>();
   readonly alt = input(true);
+
+  constructor() {
+    const seo = inject(Seo);
+    effect(() => {
+      seo.setJsonLd('ld-faq', {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: this.faq().items.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: { '@type': 'Answer', text: item.answer },
+        })),
+      });
+    });
+    inject(DestroyRef).onDestroy(() => seo.removeJsonLd('ld-faq'));
+  }
 }
