@@ -4,7 +4,7 @@ export const SITE = {
   vatNumber: '16119691000',
   address: 'Roma',
   email: 'info@trialfa.eu',
-  bookingUrl: '/#contatti',
+  bookingUrl: 'https://calendly.com/trialfa-info/30min',
   contactEndpoint: '/api/contact',
   accessibilityReviewDate: '7 dicembre 2026',
 } as const;
