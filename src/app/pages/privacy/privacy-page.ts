@@ -15,6 +15,7 @@ import { setPageDescription } from '../../shared/page-meta';
       <h2>Quali dati trattiamo</h2>
       <ul>
         <li>Dati di navigazione: indirizzo IP, data e ora, pagina richiesta, registrati dal servizio di hosting per il funzionamento e la sicurezza del sito.</li>
+        <li>Statistiche di visita aggregate: pagine viste, sito di provenienza, paese, tipo di dispositivo e browser, raccolte con Cloudflare Web Analytics senza cookie e senza identificare i singoli visitatori.</li>
         <li>Dati che ci inviate voi: nome, azienda, email, telefono e quanto ci scrivete con il modulo di contatto, via email o quando prenotate una call.</li>
       </ul>
 
@@ -22,13 +23,14 @@ import { setPageDescription } from '../../shared/page-meta';
       <ul>
         <li>Rispondere alle vostre richieste e preparare una proposta: misure precontrattuali richieste da voi (art. 6.1.b GDPR).</li>
         <li>Garantire la sicurezza del sito: nostro legittimo interesse (art. 6.1.f GDPR).</li>
+        <li>Capire quante persone visitano il sito e quali pagine leggono, in forma aggregata: nostro legittimo interesse (art. 6.1.f GDPR).</li>
       </ul>
 
       <h2>Cookie e strumenti di terze parti</h2>
-      <p>Il sito non usa cookie di profilazione né strumenti di statistica. I caratteri tipografici sono ospitati sul nostro server, quindi la navigazione non invia dati a servizi di terzi.</p>
+      <p>Il sito non usa cookie, né di profilazione né tecnici. Per le statistiche di visita usiamo Cloudflare Web Analytics, che non salva nulla sul vostro dispositivo e non traccia i singoli visitatori. I caratteri tipografici sono ospitati sul nostro server.</p>
 
       <h2>A chi li comunichiamo</h2>
-      <p>Ai fornitori che ci servono per lavorare, nominati responsabili del trattamento: Microsoft (hosting del sito, Azure), OVHcloud (posta elettronica), Calendly (prenotazione delle call). Non vendiamo né cediamo i dati ad altri.</p>
+      <p>Ai fornitori che ci servono per lavorare, nominati responsabili del trattamento: Microsoft (hosting del sito, Azure), Cloudflare (statistiche di visita), OVHcloud (posta elettronica), Calendly (prenotazione delle call). Non vendiamo né cediamo i dati ad altri.</p>
 
       <h2>Per quanto tempo</h2>
       <p>I dati di navigazione sono conservati dal fornitore dell'hosting per il tempo necessario alla sicurezza del servizio. I dati delle richieste per 24 mesi dall'ultimo contatto, salvo obblighi di legge se diventate clienti.</p>
